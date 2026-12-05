@@ -1,21 +1,21 @@
 [{
     "config": {
       "user": {
-        "phone": "15315323244",
-        "password": "843579218Qwe"
+        "phone": "工学云手机号1",
+        "password": "工学云密码1"
       },
       "clockIn": {
         "mode": "twice_daily",
         "location": {
-          "address": "山东省 · 青岛市 · 黄岛区 · 隐珠街道办事处临港路2078号",
-          "latitude": "35.902645",
-          "longitude": "120.023928",
-          "province": "山东省",
-          "city": "青岛市",
-          "area": "黄岛区"
+          "address": "四川省 · 成都市 · 高新区 · 在科创十一街附近",
+          "latitude": "30.559922",
+          "longitude": "104.093023",
+          "province": "四川省",
+          "city": "成都市",
+          "area": "高新区"
         },
         "holidaysClockIn": false,
-        "customDays": [1, 2, 3, 4, 5, 6],
+        "customDays": [1, 2, 3, 4, 5],
         "time": { 
           "start": "7:00",
           "end": "17:00",
@@ -23,7 +23,7 @@
         }
       },
       "smtp": {
-        "enable": false,
+        "enable": true,
         "host": "smtp.qq.com",
         "port": 465,
         "username": "your_email@qq.com",
