@@ -1,44 +1,36 @@
-{
-  "config": {
-    "user": {
-      "phone": "工学云手机号",
-      "password": "密码"
-    },
-    "clockIn": {
-      "mode": "everyday",
-      "location": {
-        "address": "四川省 · 成都市 · 高新区 · 在科创十一街附近",
-        "latitude": "30.559922",
-        "longitude": "104.093023",
-        "province": "四川省",
-        "city": "成都市",
-        "area": "高新区"
+[{
+    "config": {
+      "user": {
+        "phone": "15315323244",
+        "password": "843579218Qwe"
       },
-      "holidaysClockIn": false,
-      "customDays": [
-        1,
-        2,
-        3,
-        4,
-        5
-      ],
-      "time": {
-        "start": "08:00",
-        "float": 10
-      }
-    },
-    "smtp": {
-      "enable": true,
-      "host": "smtp服务地址",
-      "port": 465,
-      "username": "发件人邮箱",
-      "password": "smtp密码",
-      "from": "发件人名称",
-      "to": [
-        "收件人邮箱1",
-        "收件人邮箱2"
-      ]
-    },
-    "device": "{brand: Xiaomi 17Pro, systemVersion: 16, Platform: Android, isPhysicalDevice: true, incremental: 25098PN5AC}"
-  }
-}
+      "clockIn": {
+        "mode": "twice_daily",
+        "location": {
+          "address": "山东省 · 青岛市 · 黄岛区 · 隐珠街道办事处临港路2078号",
+          "latitude": "35.902645",
+          "longitude": "120.023928",
+          "province": "山东省",
+          "city": "青岛市",
+          "area": "黄岛区"
+        },
+        "holidaysClockIn": false,
+        "customDays": [1, 2, 3, 4, 5, 6],
+        "time": { 
+          "start": "7:00",
+          "end": "17:00",
+          "float": 1
+        }
+      },
+      "smtp": {
+        "enable": false,
+        "host": "smtp.qq.com",
+        "port": 465,
+        "username": "your_email@qq.com",
+        "password": "your_smtp_password",
+        "from": "工学云签到通知",
+        "to": ["your_email@qq.com"]
+      },
+      "device": "{brand: TA J20, systemVersion: 17, Platform: Android, isPhysicalDevice: true, incremental: K23V10A}"
+    }}
+]
